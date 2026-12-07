@@ -15,6 +15,17 @@ Aqui estão os dois textos do vídeo, prontos para copiar:
 
 Antes de usar, ajuste nas instruções as **suas** contas, cartões (com o dia que fecha e o dia que vence) e categorias.
 
+## Configure o seu painel (por mensagem)
+
+O painel começa vazio. No próprio projeto, mande:
+
+- **orçamento:** "meu orçamento de mercado é 1.200 e de lazer é 300";
+- **renda:** "minha renda é 6.200";
+- **contas fixas:** "aluguel de 1.650, todo dia 5, Pix no Nubank" (uma por mensagem ou várias de uma vez);
+- **cartão novo:** "cartão Itaú final 1234, fecha dia 10, vence dia 17, limite 3.000".
+
+Para mudar ou tirar alguma coisa, é só falar: ele mostra o que vai mudar e só altera depois do seu "sim".
+
 ## No dia a dia (pelo celular)
 
 Abra o app do Claude, entre no projeto e mande:
