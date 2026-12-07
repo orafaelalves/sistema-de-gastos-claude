@@ -1,0 +1,15 @@
+Crie um artefato chamado "Meu Painel de Gastos": um painel de finanças pessoais que guarda os dados no banco do próprio artefato (armazenamento persistente e pessoal: só eu vejo os dados), para eu alimentar pela conversa deste projeto.
+
+Banco de dados (coleções):
+- "lancamentos": um documento por gasto ou entrada, com data (AAAA-MM-DD), descricao, valor (número), tipo ("saida" ou "entrada"), categoria, forma_pagamento ("debito", "credito", "pix", "dinheiro", "boleto"), conta, cartao, parcela ("1/3"), status ("pago" ou "pendente"), vencimento, origem ("fala", "foto", "pdf", "manual"), estabelecimento, observacao, criado_em.
+- "custos_fixos": nome, valor, dia (do vencimento), categoria, forma_pagamento, pagos (lista de meses "AAAA-MM").
+- "investimentos": data, ativo, instituicao, tipo ("aporte" ou "resgate"), valor.
+- "config/geral": orcamentos (categoria: valor do mês), cartoes (nome, fecha, vence, limite), renda.
+
+Telas, com seletor de mês no topo:
+1. Resumo: saldo do mês em destaque, entradas, saídas e % do orçamento usado; gráfico do gasto acumulado no mês com a linha do orçamento; "Para onde foi" (gastos por categoria); orçamento por categoria com barras que ficam laranja a partir de 80% e vermelhas a partir de 100%; avisos (categoria estourando, conta pendente ou atrasada, custo fixo sem pagamento); extrato do mês com um selo da origem (fala, foto, PDF) e o lançamento novo piscando quando chega.
+2. Cartões: fatura do mês de cada cartão, limite usado e as compras (com a parcela).
+3. Custos fixos: total por mês, quantos já foram pagos e a situação de cada um (pago, a vencer, atrasado).
+4. Investimentos: total investido, por ativo, e os movimentos.
+
+Regras: o painel atualiza sozinho quando um dado novo chega no banco; começa vazio, com mensagens de exemplo do que eu posso mandar ("sorvete, dez reais, débito no Nubank"); funciona bem no celular; valores em reais (R$ 1.234,56) e datas em dd/mm.
